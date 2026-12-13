@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mohesham16.carmaintenance",
+    "sha256_cert_fingerprints": [
+      "94:71:8D:A2:54:43:F1:31:93:25:86:F6:2D:E6:6D:97:C7:7E:6D:E0:C3:99:F2:FF:55:0D:D4:96:50:7C:E1:FB"
+    ]
+  }
+}]
