@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>مستنداتي</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      color: #19273a;
+      background: #f3f6fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: 24px 16px;
+      display: grid;
+      place-items: center;
+      background: #f3f6fa;
+    }
+
+    .card {
+      width: min(100%, 420px);
+      padding: 32px 24px 24px;
+      text-align: center;
+      background: #fff;
+      border: 1px solid #e3e9f1;
+      border-radius: 24px;
+      box-shadow: 0 12px 32px rgba(24, 48, 78, 0.09);
+    }
+
+    .icon {
+      display: block;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 20px;
+      border-radius: 22px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 29px;
+      line-height: 1.25;
+      font-weight: 750;
+      letter-spacing: 0;
+    }
+
+    .description {
+      margin: 0 0 28px;
+      color: #4d5d70;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .download {
+      display: flex;
+      min-height: 60px;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 16px;
+      background: #245fab;
+      color: #fff;
+      font-size: 20px;
+      line-height: 1.3;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .download:focus-visible {
+      outline: 3px solid #8db6f0;
+      outline-offset: 3px;
+    }
+
+    .version {
+      margin: 16px 0 0;
+      color: #68778a;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 360px) {
+      .card { padding: 28px 20px 22px; }
+      .icon { width: 88px; height: 88px; }
+      h1 { font-size: 27px; }
+      .description { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="./icon.png" alt="أيقونة تطبيق مستنداتي" width="96" height="96">
+    <h1>مستنداتي</h1>
+    <p class="description">تنظيم أوراقك والبحث عنها.</p>
+    <a class="download" href="https://github.com/mohesham16/mohesham16.github.io/releases/download/mydocs-v3.9/mydocs-native-v30.apk">تحميل</a>
+    <p class="version">الإصدار <bdi dir="ltr">3.9</bdi> · <bdi dir="ltr">28/12/2026</bdi></p>
+  </main>
+</body>
+</html>
